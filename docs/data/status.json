@@ -1,8 +1,8 @@
 {
   "journalName": "Bulletin of Engineering Geology and the Environment (BOEG)",
   "emUrl": "https://www.editorialmanager.com/boeg/default2.aspx",
-  "lastCheckedAt": "2026-12-10T04:34:38.130Z",
-  "lastSuccessAt": "2026-12-10T04:34:38.130Z",
+  "lastCheckedAt": "2026-12-11T06:47:33.353Z",
+  "lastSuccessAt": "2026-12-11T06:47:33.353Z",
   "lastCheckStatus": "OK",
   "lastCheckMessage": "巡检正常（共 1 篇稿件，状态暂无新变化）",
   "manuscripts": [
@@ -48,6 +48,14 @@
     }
   ],
   "checkLogs": [
+    {
+      "timestamp": "2026-12-11T06:47:33.353Z",
+      "ok": true,
+      "changesCount": 0,
+      "emailSent": false,
+      "emailError": null,
+      "message": "巡检正常（共 1 篇稿件，状态暂无新变化）"
+    },
     {
       "timestamp": "2026-12-10T04:34:38.130Z",
       "ok": true,
