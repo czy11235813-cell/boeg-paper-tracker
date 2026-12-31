@@ -1,10 +1,10 @@
 {
   "journalName": "Bulletin of Engineering Geology and the Environment (BOEG)",
   "emUrl": "https://www.editorialmanager.com/boeg/default2.aspx",
-  "lastCheckedAt": "2026-12-30T20:25:33.182Z",
+  "lastCheckedAt": "2026-12-31T08:32:50.682Z",
   "lastSuccessAt": "2026-12-30T20:25:33.182Z",
-  "lastCheckStatus": "OK",
-  "lastCheckMessage": "巡检正常（共 1 篇稿件，状态暂无新变化）",
+  "lastCheckStatus": "ERROR",
+  "lastCheckMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.editorialmanager.com/boeg/default2.aspx\", waiting until \"domcontentloaded\"\n",
   "manuscripts": [
     {
       "manuscriptNumber": "BOEG-D-26-01970",
@@ -48,6 +48,13 @@
     }
   ],
   "checkLogs": [
+    {
+      "timestamp": "2026-12-31T08:32:50.682Z",
+      "ok": false,
+      "changesCount": 0,
+      "emailSent": false,
+      "message": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.editorialmanager.com/boeg/default2.aspx\", waiting until \"domcontentloaded\"\n"
+    },
     {
       "timestamp": "2026-12-30T20:25:33.182Z",
       "ok": true,
@@ -434,14 +441,6 @@
     },
     {
       "timestamp": "2026-11-30T10:31:40.937Z",
-      "ok": true,
-      "changesCount": 0,
-      "emailSent": false,
-      "emailError": null,
-      "message": "巡检正常（共 1 篇稿件，状态暂无新变化）"
-    },
-    {
-      "timestamp": "2026-11-29T21:26:35.412Z",
       "ok": true,
       "changesCount": 0,
       "emailSent": false,
